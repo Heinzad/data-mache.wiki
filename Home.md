@@ -4,7 +4,7 @@ Data Mache is to data what papier-mache is to paper.
 
 
 
-# Conventions 
+# Programming Conventions 
 
 ## MSSQL Database Programming Conventions 
 
